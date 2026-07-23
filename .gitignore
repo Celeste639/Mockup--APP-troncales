@@ -1,0 +1,11 @@
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
